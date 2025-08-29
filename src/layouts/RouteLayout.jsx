@@ -5,11 +5,13 @@ import Main from "../components/layouts/Main";
 
 const RouteLayout = () => {
   return (
-    <>
+    <div className="flex flex-col min-h-screen">
       <Header />
-      <Main />
+      <div className="grow">
+        <Main />
+      </div>
       <Footer />
-    </>
+    </div>
   );
 };
 

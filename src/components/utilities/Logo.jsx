@@ -4,8 +4,8 @@ import { Link } from "react-router-dom";
 
 const Logo = () => {
   return (
-    <Link>
-      <img src={logo} alt="logo" className="w-36" />
+    <Link to="/">
+      <img src={logo} alt="logo" className="w-30" />
     </Link>
   );
 };
