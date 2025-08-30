@@ -1,1 +1,6 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Bamum&display=swap");
 @import "tailwindcss";
+
+@theme {
+  --font-noto-sans-bamum: "Noto Sans Bamum", sans-serif;
+}
